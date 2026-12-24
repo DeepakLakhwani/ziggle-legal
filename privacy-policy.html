@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Ziggle</title>
+  <meta name="description"
+    content="Official Privacy Policy for Ziggle (app.ziggle.com), operated by Codewise Solutions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a class="brand" href="index.html">ziggle<span class="dot">.</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a class="active" href="privacy-policy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="child-safety.html">Child Safety</a>
+        <a href="delete-account.html">Delete Account</a>
+      </nav>
+    </header>
+
+    <main>
+      <article class="card">
+        <span class="eyebrow">Privacy &amp; Data Protection</span>
+        <h1>Privacy <span>Policy</span></h1>
+        <p class="meta">App: Ziggle (<code>app.ziggle.com</code>) &middot; Operator: Codewise Solutions &middot;
+          Effective Date: December 23, 2026 &middot; Last Updated: December 23, 2026</p>
+
+        <p>
+          Welcome to <strong>Ziggle</strong>, a global 18+ dating application operated by
+          <strong>Codewise Solutions</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;).
+          This Privacy Policy explains what information we collect, why we collect it, how we protect it,
+          and the privacy rights available to you worldwide.
+        </p>
+
+        <div class="callout">
+          <strong>Key Privacy Highlights:</strong>
+          No ad SDKs &middot; We never sell your personal data &middot; Exact GPS coordinates are never shown publicly
+          &middot;
+          EXIF/GPS metadata is stripped from photos on-device before upload &middot;
+          Chat translation runs 100% on-device &middot; You can delete your account anytime.
+        </div>
+
+        <h2>1. Eligibility (18+ Only)</h2>
+        <p>
+          Ziggle is strictly intended for adults aged <strong>18 years and older</strong>. We do not knowingly
+          collect personal data from anyone under 18. See our <a href="child-safety.html">Child Safety (CSAE)
+            Standards</a>
+          for how we prevent and report underage accounts or abuse.
+        </p>
+
+        <h2>2. Information We Collect</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Details</th>
+                <th>Visibility</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Account &amp; Sign-In</strong></td>
+                <td>Email address, sign-in method (Email/Password or Google Sign-In), email verification status, E.164
+                  mobile number, and exact date of birth.</td>
+                <td><strong>Private</strong> (stored in your isolated account vault; never shown on public cards).</td>
+              </tr>
+              <tr>
+                <td><strong>Public Profile</strong></td>
+                <td>Display name, computed age (derived from birth year only), gender, looking-for preference, bio (up
+                  to 1,000 characters), interests, prompts, spoken languages, uploaded photos, coarse city/country
+                  label, coarse geohash bucket (<code>geohash4..6</code>), and server-derived ISO country code.</td>
+                <td><strong>Visible</strong> to other signed-in Ziggle members in Discovery, Likes, and Matches (unless
+                  your account is paused).</td>
+              </tr>
+              <tr>
+                <td><strong>Location (Optional)</strong></td>
+                <td>Foreground approximate location (<code>ACCESS_COARSE_LOCATION</code>) only when you tap <em>Use
+                    Approximate Location</em>. We never request background location. You may alternatively choose a city
+                  from our offline World Cities picker (GeoNames data).</td>
+                <td>Exact coordinates remain <strong>Private</strong>; only coarse geohashes and city/country labels (or
+                  country only, if enabled) are used publicly.</td>
+              </tr>
+              <tr>
+                <td><strong>Activity &amp; Chats</strong></td>
+                <td>Swipes (like, pass, super like), matches, incoming likes, text and photo chat messages, emoji
+                  reactions, typing indicators, online status, read receipts (reciprocal toggle), blocks, safety
+                  reports, support/feedback tickets, and FCM push notification token.</td>
+                <td>Scoped only to you and the relevant matched participant (or moderators for submitted
+                  reports/tickets).</td>
+              </tr>
+              <tr>
+                <td><strong>Subscription Metadata</strong></td>
+                <td>Product ID, plan tier (Free / Ziggle Plus), status, expiry date, and a one-way <strong>SHA-256
+                    hash</strong> of the Google Play purchase token (for anti-replay verification).</td>
+                <td><strong>Private</strong>. Ziggle never receives or stores your card, bank, or UPI numbers.</td>
+              </tr>
+              <tr>
+                <td><strong>Regional &amp; Technical Defaults</strong></td>
+                <td>Approximate country code inferred at Cloudflare&rsquo;s edge (<code>request.cf.country</code>) for
+                  dial-code defaults, distance units (<code>mi</code>/<code>km</code>), city placeholders, and country
+                  filtering; clamped UTC timezone offset (for daily swipe-limit resets, updated at most once per 24
+                  hours).</td>
+                <td><strong>Private / internal.</strong> Raw IP addresses are not stored in our database.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>3. What We Do Not Do</h2>
+        <ul>
+          <li>We do <strong>not</strong> sell, rent, or trade your personal information to data brokers or advertisers.
+          </li>
+          <li>We do <strong>not</strong> include third-party advertising SDKs or cross-app ad tracking.</li>
+          <li>We do <strong>not</strong> send your private chat text to any external translation API &mdash; message
+            translation uses <strong>on-device Google ML Kit</strong> (only language model files are downloaded on
+            demand).</li>
+          <li>We do <strong>not</strong> run your chat messages through third-party servers for scam-keyword reminders
+            &mdash; anti-scam link/payment nudges run locally on your device.</li>
+          <li>We strip embedded EXIF metadata (such as camera details and GPS tags) from photos on-device before
+            uploading them.</li>
+        </ul>
+
+        <h2>4. How We Use Your Information</h2>
+        <ul>
+          <li>Create, verify, and secure your account (including blocking known disposable/temporary email domains and
+            preventing duplicate or fraudulent access).</li>
+          <li>Power Discovery, distance/country filtering, mutual matching, real-time messaging, online presence, typing
+            indicators, and push notifications (respecting your notification preferences).</li>
+          <li>Enforce Free vs. Ziggle Plus features, daily/weekly swipe quotas, and verify Google Play subscriptions
+            server-side.</li>
+          <li>Protect community safety, investigate reports, enforce bans, prevent scams/spam, and comply with child
+            safety and legal obligations.</li>
+          <li>Respond to Help &amp; Feedback inquiries and account deletion requests.</li>
+        </ul>
+
+        <h2>5. Service Providers &amp; International Transfers</h2>
+        <p>We rely on trusted infrastructure providers to operate Ziggle:</p>
+        <ul>
+          <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Realtime Database, Cloud Messaging, and
+            Firebase App Check / Play Integrity).</li>
+          <li><strong>Cloudflare</strong> (Workers API proxy and R2 object storage / CDN for profile and chat images).
+          </li>
+          <li><strong>Google Play Billing</strong> (subscription checkout, renewals, cancellations, refunds, and
+            purchase verification).</li>
+          <li><strong>Google ML Kit</strong> (on-device language identification and translation model delivery).</li>
+          <li><strong>GeoNames</strong> (open offline city dataset, CC BY 4.0 &mdash; no user data is sent to GeoNames).
+          </li>
+        </ul>
+        <p>
+          Because Ziggle serves a global audience, your information may be processed on servers located outside your
+          country of residence. We use TLS encryption in transit and rely on our providers&rsquo; security and
+          international data-transfer safeguards.
+        </p>
+
+        <h2>6. Your Privacy Controls Inside Ziggle</h2>
+        <ul>
+          <li><strong>Pause Discovery:</strong> Hide your profile from new Discovery matches anytime while keeping
+            existing chats.</li>
+          <li><strong>Show Country Only:</strong> Hide your city name on Discovery cards.</li>
+          <li><strong>Online Status &amp; Last Seen:</strong> Turn off live active presence anytime.</li>
+          <li><strong>Read Receipts (Seen):</strong> Turn off read receipts reciprocally.</li>
+          <li><strong>Notification Controls:</strong> Individually toggle Matches, Likes, Super Likes, and Messages
+            alerts, or mute any individual chat.</li>
+          <li><strong>Block, Report, Unsend &amp; Clear Chat:</strong> Built directly into profiles and conversations.
+          </li>
+        </ul>
+
+        <h2>7. Data Retention &amp; Deletion</h2>
+        <ul>
+          <li>Your profile and account data are kept while your account remains active.</li>
+          <li><strong>Pass swipes</strong> are configured to auto-expire after approximately <strong>60 days</strong>.
+          </li>
+          <li>You can permanently delete your account inside the app or via email &mdash; see <a
+              href="delete-account.html">Delete Your Account</a> for the exact step-by-step process and retention
+            breakdown.</li>
+          <li>In-app deletion removes your Auth login, public profile, private vault, photos, swipes, and likes
+            immediately. Email deletion requests are completed within <strong>7 business days</strong> (max 30 days).
+          </li>
+          <li>Existing matches are closed with your profile anonymized to <strong>&ldquo;Deleted User&rdquo;</strong>.
+            Strictly minimal safety reports, moderation records, and anonymized hashed billing token IDs may be retained
+            where required for law, fraud prevention, replay protection, or child safety.</li>
+        </ul>
+
+        <h2>8. Security</h2>
+        <p>
+          We protect user data using HTTPS/TLS encryption in transit, separated public and private database
+          collections, server-authoritative rules for matching, billing, quotas, and moderation, Firebase App Check
+          attestation, server-side file type and size verification for uploaded images, and re-authentication prior
+          to account deletion. While no system is 100% immune from risk, we continuously maintain and improve our
+          security safeguards.
+        </p>
+
+        <h2>9. Your Global Privacy Rights</h2>
+        <p>Depending on where you live, you may have the following rights (subject to applicable legal exceptions):</p>
+        <ul>
+          <li><strong>EU / EEA (GDPR) &amp; UK (UK GDPR):</strong> Rights of access, rectification, erasure,
+            restriction, objection, data portability, withdrawal of consent, and lodging a complaint with your local
+            data protection authority.</li>
+          <li><strong>India (DPDP Act 2023):</strong> Rights to access information about processing, correction,
+            erasure, withdrawal of consent, and grievance redressal.</li>
+          <li><strong>United States (including California CCPA/CPRA):</strong> Rights to know, delete, correct, and
+            non-discrimination. We do <strong>not</strong> &ldquo;sell&rdquo; or &ldquo;share&rdquo; personal
+            information as defined by CCPA/CPRA.</li>
+          <li><strong>Brazil (LGPD):</strong> Rights to confirmation, access, correction,
+            anonymization/blocking/deletion, and portability.</li>
+        </ul>
+        <p>
+          To exercise any privacy right or request a copy of your data, email us at
+          <a href="mailto:support.ziggle@gmail.com">support.ziggle@gmail.com</a> from your registered account email.
+        </p>
+
+        <h2>10. Grievance &amp; Privacy Contact</h2>
+        <div class="callout">
+          <strong>Operator / Data Controller:</strong> Codewise Solutions<br>
+          <strong>Privacy &amp; Grievance Contact Email:</strong> <a
+            href="mailto:support.ziggle@gmail.com">support.ziggle@gmail.com</a><br>
+          <strong>Subject Line:</strong> <code>Ziggle Privacy Request</code><br>
+          <strong>Response Window:</strong> We aim to acknowledge requests promptly and resolve verified requests within
+          7&ndash;30 days, as required by applicable law.
+        </div>
+
+        <h2>11. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy as Ziggle adds features or legal requirements change. Updates will be
+          posted on this page with an updated <em>Last Updated</em> date. Continued use of Ziggle after changes
+          take effect means you accept the updated policy.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; 2026 Codewise Solutions &middot; Ziggle</span>
+      <span>City data &copy; <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (CC BY
+        4.0)</span>
+    </footer>
+  </div>
+</body>
+
+</html>

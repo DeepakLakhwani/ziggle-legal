@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete Your Account &amp; Data — Ziggle</title>
+  <meta name="description"
+    content="How to permanently delete your Ziggle dating app account and associated personal data, in-app or via web request.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a class="brand" href="index.html">ziggle<span class="dot">.</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="child-safety.html">Child Safety</a>
+        <a class="active" href="delete-account.html">Delete Account</a>
+      </nav>
+    </header>
+
+    <main>
+      <article class="card">
+        <span class="eyebrow">Account &amp; Data Deletion</span>
+        <h1>Delete Your <span>Ziggle Account</span></h1>
+        <p class="meta">App: Ziggle (<code>app.ziggle.com</code>) &middot; Developer: Codewise Solutions &middot; Last
+          Updated: December 23, 2026</p>
+
+        <p>
+          You can permanently delete your Ziggle account and associated personal data at any time.
+          Account deletion is <strong>permanent and cannot be undone</strong>.
+        </p>
+
+        <h2>Option 1: Delete Instantly Inside the App (Recommended)</h2>
+        <ol>
+          <li>Open <strong>Ziggle</strong> and sign in to your account.</li>
+          <li>Tap the <strong>Profile</strong> tab in the bottom navigation bar.</li>
+          <li>Scroll down and tap <strong>Delete Account</strong>.</li>
+          <li>Re-verify your identity for security:
+            <ul>
+              <li><strong>Email &amp; Password accounts:</strong> Enter your current account password.</li>
+              <li><strong>Google Sign-In accounts:</strong> Confirm with your linked Google account.</li>
+            </ul>
+          </li>
+          <li>Confirm permanent deletion. Your account and uploaded media are deleted immediately.</li>
+        </ol>
+
+        <h2>Option 2: Request Deletion Without the App (Web / Email)</h2>
+        <p>
+          If you have already uninstalled Ziggle or cannot access the app, email us from the email address registered
+          with your Ziggle account:
+        </p>
+        <div class="callout">
+          <strong>Deletion Request Email:</strong> <a
+            href="mailto:support.ziggle@gmail.com?subject=Ziggle%20Account%20Deletion%20Request&amp;body=Please%20permanently%20delete%20my%20Ziggle%20account.%0ARegistered%20email%3A%20%0ASign-in%20method%20(Email%20%2F%20Google)%3A%20">support.ziggle@gmail.com</a><br>
+          <strong>Subject:</strong> <code>Ziggle Account Deletion Request</code><br>
+          <strong>Include:</strong> Your registered account email address and whether you signed in with Email/Password
+          or Google. (Never send your password.)<br>
+          <strong>Processing Time:</strong> Verified requests are processed within <strong>7 business days</strong>
+          (maximum 30 days under applicable privacy laws), and you will receive a confirmation email once complete.
+        </div>
+        <p>
+          <a class="btn"
+            href="mailto:support.ziggle@gmail.com?subject=Ziggle%20Account%20Deletion%20Request&amp;body=Please%20permanently%20delete%20my%20Ziggle%20account.%0ARegistered%20email%3A%20%0ASign-in%20method%20(Email%20%2F%20Google)%3A%20">Send
+            Deletion Request Email</a>
+        </p>
+
+        <h2>What Gets Deleted vs. What May Be Retained</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Action on Deletion</th>
+                <th>Retention Window</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Firebase Auth account (login email &amp; credentials)</td>
+                <td>Permanently deleted</td>
+                <td>Immediate (up to 7 business days for email requests)</td>
+              </tr>
+              <tr>
+                <td>Public profile (name, age, bio, prompts, interests, languages, coarse location)</td>
+                <td>Permanently deleted</td>
+                <td>Immediate</td>
+              </tr>
+              <tr>
+                <td>Private account vault (email, phone number, exact location, preferences, blocks, FCM device tokens,
+                  chat preferences)</td>
+                <td>Permanently deleted</td>
+                <td>Immediate</td>
+              </tr>
+              <tr>
+                <td>Uploaded profile photos &amp; in-chat images (Cloudflare R2)</td>
+                <td>Permanently deleted</td>
+                <td>Immediate (CDN caches expire automatically)</td>
+              </tr>
+              <tr>
+                <td>Swipes sent &amp; incoming likes received</td>
+                <td>Permanently deleted</td>
+                <td>Immediate</td>
+              </tr>
+              <tr>
+                <td>Existing chat threads with other users</td>
+                <td>Match closed/unmatched; your name and avatar are anonymized to <strong>&ldquo;Deleted
+                    User&rdquo;</strong></td>
+                <td>Chat record retained for the other participant&rsquo;s continuity until they clear/delete or delete
+                  their account</td>
+              </tr>
+              <tr>
+                <td>Safety reports, moderation/audit logs &amp; hashed billing token IDs (no email/name/photos)</td>
+                <td>Retained only as strictly necessary for fraud prevention, replay protection, child safety, or legal
+                  obligations</td>
+                <td>Only as long as required by law or legitimate safety need</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout danger">
+          <strong>Important — Active Ziggle Plus Subscriptions:</strong><br>
+          Deleting your Ziggle account <strong>does not automatically cancel</strong> a recurring Google Play
+          subscription.
+          To avoid future charges, cancel your subscription in
+          <a href="https://play.google.com/store/account/subscriptions?package=app.ziggle.com" target="_blank"
+            rel="noopener">Google Play &rarr; Payments &amp; subscriptions &rarr; Subscriptions</a>
+          before or after deleting your account.
+        </div>
+
+        <p style="font-size: 13.5px; color: var(--muted);">
+          Want to take a break without losing your matches? You can temporarily pause your profile anytime in
+          <strong>Account Settings &rarr; Pause Discovery</strong> inside Ziggle.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; 2026 Codewise Solutions · Ziggle</span>
+      <span><a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms</a> &middot; <a
+          href="child-safety.html">Child Safety</a></span>
+    </footer>
+  </div>
+</body>
+
+</html>
